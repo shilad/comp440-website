@@ -208,6 +208,15 @@ readings:
     url: "https://arxiv.org/pdf/2506.23678"
     sources:
       - { text: ACM version, url: "https://dl.acm.org/doi/full/10.1145/3742413.3789091" }
+  # Set Dec 2 (instructor, by voice: "add a reflection for Dario's essay on
+  # Tuesday"). Title and date (Nov 30, 2026) are the page's own, fetched Dec 3
+  # (HTTP 200). Not a speaker day, so it has a `form_option`; the matching
+  # dropdown option must be on the form for the Submit link to prefill it.
+  - date: 2026-12-08
+    form_option: "Dec 8 (Tue) — Amodei, We Must Pace the Frontier, Part 2"
+    cite: 'Amodei, "We Must Pace the Frontier, Part 2" (Nov 30, 2026)'
+    label: essay
+    url: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
 
 # Deadlines are declared here, once. The build joins them onto the grid above
 # and fails if one no longer lands on a class meeting.
